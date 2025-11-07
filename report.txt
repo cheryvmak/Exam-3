@@ -1,0 +1,10 @@
+The journey from  data cleaning, which is critical for ensuring that the data used for training the machine learning models is both accurate and meaningful. 
+After checking the number of missing value, duplicates, there is no missing value in the dataset. The dataset had some duplicates that needed attention 
+before proceeding with the univariate analysis, to simple model building, comparing models, and then deployment. So i create a quality_label to reclassify 
+the quality based on the quality value.
+
+ I dropped any unnecessary or irrelevant columns, which is quality_label column that didn't add value to the predictive task at hand.
+
+ Next, I performed feature scaling using MinMax Scaling. This step normalizes the data, ensuring that each feature contributes 
+ equally to the model's decision-making process. This is particularly important for models sensitive to feature scaling, like Logistic Regression  and **K-Nearest Neighbors**.
+
